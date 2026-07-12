@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: Presentando el Cursor</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+		<script language="JavaScript" type="text/javascript" src="sniffer.js"></script>
+<script type="text/javascript" language="JavaScript">
+<!--
+
+//Disable right click script III- By Renigade (renigade@mediaone.net)
+//For full source code, visit http://www.dynamicdrive.com
+
+var message="";
+///////////////////////////////////
+function clickIE() {if (document.all) {(message);return false;}}
+function clickNS(e) {if 
+(document.layers||(document.getElementById&&!document.all)) {
+if (e.which==2||e.which==3) {(message);return false;}}}
+if (document.layers) 
+{document.captureEvents(Event.MOUSEDOWN);document.onmousedown=clickNS;}
+else{document.onmouseup=clickNS;document.oncontextmenu=clickIE;}
+
+document.oncontextmenu=new Function("return false")
+// --> 
+</script>
+    
+  </head>
+	<body>
+		<h1 class="title">Presentando el Cursor</h1>
+	<div align="right">
+		<img src="images/words.gif" width="130" height="33" alt="Ratoneando" />
+		<img src="images/mouse-sm.gif" align="middle" width="60" height="55" alt="Ratón" />
+	</div>
+	<div align="center">
+		<p>El Cursor normalmente aparece como una flecha en la pantalla, pero la apariencia cambia dependiendo del punto en que se encuentre el <br /> ratón en la pantalla y el programa que esté usando.</p><br />
+		
+          <nobr>En esta clase el cursor va a cambiar forma</nobr></td><td align="left">&nbsp;de una flecha <script language="JavaScript" type="text/javascript">
+<!--
+var theimage="";
+if (lin){theimage="arrowlinux.gif"}
+else if (mac){theimage="arrowosx.gif"}
+else {theimage="arrow.gif"}
+
+var thecode='<img src="images/' + theimage + '" width="17" height="29" alt="una flecha" align="top"/>';
+document.write(thecode);
+-->
+</script><br />
+&nbsp;a una mano 
+<script language="JavaScript" type="text/javascript">
+<!--
+var theimage="";
+if (lin){theimage="lghandlinux.gif"}
+else if (mac){theimage="lghandosx.gif"}
+else {theimage="lghand.gif"}
+
+var thecode='<img src="images/' + theimage + '" width="29" height="33" alt="una mano" align="top"/>';
+document.write(thecode);
+-->
+</script><br />
+&nbsp;y a una barra "I" 
+<script language="JavaScript" type="text/javascript">
+<!--
+var theimage="";
+if (lin){theimage="ibeamlinux.gif"}
+else if (mac){theimage="ibeamosx.gif"}
+else {theimage="ibeam.gif"}
+
+var thecode='<img src="images/' + theimage + '" width="18" height="21" alt="una barra \'I\'" align="top"/>';
+document.write(thecode);
+-->
+</script>.
+</div>
+	<script type="text/javascript" language="JavaScript1.2">
+    //<![CDATA[
+<!--
+/*
+Modified from:
+Home Hot Key Script- 
+(c) Dynamic Drive (www.dynamicdrive.com)
+For full source code, installation instructions,
+100's more DHTML scripts, and Terms Of
+Use, visit dynamicdrive.com
+*/
+
+var destination="intro5.htm"
+if (document.addEventListener){
+  document.addEventListener('keyup', page2, true); 
+} else if (document.attachEvent){
+  document.attachEvent('onkeyup', page2);
+} else if (document.layers || window.Event || window.captureEvents)
+document.captureEvents(Event.KEYUP)
+
+
+function page2(e){
+if (document.layers){
+if (e.which==13 || e.which==14)
+window.location=destination
+}
+else if (document.all){
+if (event.keyCode==13 || event.keyCode==14){
+window.location=destination;
+}
+}
+else if (e.keyCode==13 || e.keyCode==14)
+window.location=destination
+}
+
+
+
+if (mac && ie4){
+document.onkeypress=page2
+}
+else {document.onkeyup=page2}
+//-->
+//]]>
+</script>
+    <script type="text/javascript" language="javascript">
+    //<![CDATA[
+<!--
+
+var theMessage = '<div class="keypress"><br /><br />Pulse la tecla "Enter" para continuar el cursillo.</div>';
+if (mac) theMessage = '<div class="keypress">Pulse la tecla "Return" para continuar el cursillo.</div>';
+document.write(theMessage)
+    //-->
+    //]]>
+              </script>
+  <script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-4500748-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script></body>
+
+</html>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: Pulsando Doble</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+    	<script language="JavaScript" type="text/javascript" src="sniffer.js">
+</script>
+<script type="text/javascript" language="JavaScript">
+<!--
+
+//Disable right click script III- By Renigade (renigade@mediaone.net)
+//For full source code, visit http://www.dynamicdrive.com
+
+var message="";
+///////////////////////////////////
+function clickIE() {if (document.all) {(message);return false;}}
+function clickNS(e) {if 
+(document.layers||(document.getElementById&&!document.all)) {
+if (e.which==2||e.which==3) {(message);return false;}}}
+if (document.layers) 
+{document.captureEvents(Event.MOUSEDOWN);document.onmousedown=clickNS;}
+else{document.onmouseup=clickNS;document.oncontextmenu=clickIE;}
+
+document.oncontextmenu=new Function("return false")
+// --> 
+</script>
+
+    <script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+var icon1b = new Image(40,40);
+var icon2b = new Image(40,40);
+var icon3b = new Image(40,40);
+var mess1 = new Image(120,40);
+var mess2 = new Image(120,40);
+var mess3 = new Image(120,40);
+icon1b.src="images/icon1b.gif"
+icon2b.src="images/icon2b.gif"
+icon3b.src="images/icon3b.gif"
+mess1.src="images/mess1.gif"
+mess2.src="images/mess2.gif"
+mess3.src="images/mess3.gif"
+function flashMessage(theMessage){
+if (theMessage==1){
+changePic("mess1","mess1.gif");
+setTimeout("changePic('mess1','blank.gif')", 2000);
+}
+else if (theMessage==2){
+changePic("mess2","mess2.gif");
+setTimeout("changePic('mess2','blank.gif')", 2000);
+}
+else if (theMessage==3){
+changePic("mess3","mess3.gif");
+setTimeout("changePic('mess3','blank.gif')", 2000);
+}
+}
+function changePic(whichpic,theSource){
+document[whichpic].src="images/"+theSource;
+}
+// -->
+    //]]>
+    </script>
+  </head>
+  <body>
+	<h1 class="title">Pulsando Doble</h1></td>
+        <div align="right">
+			<img src="images/words.gif" width="130" height="33" alt="Ratoneando" />
+			<img src="images/mouse-sm.gif" align="middle" width="60" height="55" alt="Ratón" />
+		</div>
+		<div>
+			<p>Pulsando doble es una habilidad un poco más difícil.  Consiste en pulsar el botón<br />
+			<script language="JavaScript" type="text/javascript">
+			<!--
+			if (!mac){document.write("izquierdo ");}
+			-->
+			</script>dos veces rápidamente en sucesión sin que el ratón se mueva.  <br />Lo fundamental del pulsar doble es estar relajado y no presionar el botón muy duro. 
+			<br />Trate de pulsar doble sobre cada imagen hasta que aparezca un corto mensaje.
+   		</div>
+		<div align="center">     
+            <br /> <a href="click4.htm">Pulse aquí</a> para seguir a la próxima página.
+			<br /><br />Pulse doble cada uno de las imágenes abajo. 
+			<br />
+			<script language="JavaScript" type="text/javascript">
+			<!--
+			if (ns4){document.write('<a href="#" ondblclick="flashMessage(1)"><img src="images/icon1.gif" width="40" height="40" alt="" name="icon1" border="0" /></a>');}
+			else {document.write('<img src="images/icon1.gif" width="40" height="40" alt="" name="icon1" ondblclick="flashMessage(1)" />')}
+			-->
+			</script>
+			<img src="images/blank.gif" width="120" height="40" alt="" name="mess1" />
+			<br />
+			<script language="JavaScript" type="text/javascript">
+			<!--
+			if (ns4){document.write('<a href="#" ondblclick="flashMessage(2)"><img src="images/icon2.gif" width="40" height="40" alt="" name="icon2" border="0" /></a>');}
+			else {document.write('<img src="images/icon2.gif" width="40" height="40" alt="" name="icon2" ondblclick="flashMessage(2)" />')}
+			-->
+			</script>
+			<img src="images/blank.gif" width="120" height="40" alt="" name="mess2" />
+			<br />
+			<script language="JavaScript" type="text/javascript">
+			<!--
+			if (ns4){document.write('<a href="#" ondblclick="flashMessage(3)"><img src="images/icon3.gif" width="40" height="40" alt="" name="icon3" border="0" /></a>');}
+			else {document.write('<img src="images/icon3.gif" width="40" height="40" alt="" name="icon3" ondblclick="flashMessage(3)" />')}
+			-->
+			</script>
+			<img src="images/blank.gif" width="120" height="40" alt="" name="mess3" /></td>
+        
+				  <script type="text/javascript">
+				var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+				document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+				</script>
+				<script type="text/javascript">
+				var pageTracker = _gat._getTracker("UA-4500748-1");
+				pageTracker._initData();
+				pageTracker._trackPageview();
+				</script>
+
+		</div>
+	</body>
+
+</html>

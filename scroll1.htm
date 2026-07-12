@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: Barras de Desplazamiento</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+<script src="sniffer.js" language="JavaScript" type="text/javascript" ></script>
+
+  </head>
+  <body>
+<script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+
+var leftside;
+var topside;
+
+var winW = 630, winH = 460;
+
+if(ns4 || ns6 || ns7 ){
+winW = window.innerWidth - 16;
+winH = window.innerHeight - 16;
+}
+else if (ie){
+winW = document.body.offsetWidth - 25;
+winH = document.body.offsetHeight - 12;
+if (winH<0)
+winH = document.documentElement.clientHeight - 12;
+}
+leftside=winW-46;
+topside=winH-25;
+dy=3;		
+curX=leftside;	//starting x-coord of object
+Yposition=1;	//starting y-coord of object
+var theContent="";
+
+if (ns4) {
+theContent="<layer id='aName2' position='absolute' left='" + leftside + "px' top='" + Yposition + "px' z-index='3' visibility='visible' width='46px' height='25px'><img src='images/arrow1.gif' width='46' height='25' alt='pointing hand'/></layer>";
+ }
+else  {
+theContent="<div id='aName2' style='position:absolute;left: " + leftside + "px;top: " + Yposition + "px;z-index: 3;visibility: visible;width: 46px;height: 25px'><img src='images/arrow1.gif' width='46' height='25' alt='pointing hand'/></div>";
+}
+
+document.write(theContent);
+
+function doShift(){
+Yposition+=dy		
+if(Yposition<=0||Yposition>=winH-25) dy = -dy
+moveIt("aName2",Yposition)
+}
+
+function moveIt(ID,dY){
+if(ie){
+document.all[ID].style.top=dY
+}
+if(ns4){
+document.layers[ID].top=dY
+}
+//if(ns6){
+else{
+document.getElementById(ID).style.top=dY+"px"
+}
+}
+
+tempvar=setInterval('doShift()',40)
+
+// -->
+    //]]>
+</script>
+<h1 class="title">Barras de Desplazamiento</h1></td>
+        <div align="right">
+			<img src="images/words.gif" width="130" height="33" alt="Ratoneando" />
+			<img src="images/mouse-sm.gif" align="middle" width="60" height="55" alt="Ratón" />
+		</div>
+<script language="JavaScript" type="text/javascript">
+<!--
+var theimage="";
+if (winvista){ theimage="scroll1vista.gif"}
+else if (winxp) {theimage="scroll1xp.gif"}
+else if (lin){theimage="scroll1linux.gif"}
+else if (mac){theimage="scroll1osx.gif"}
+else {theimage="scroll1.gif"}
+
+var thecode='<img src="images/' + theimage + '" width="150" height="180" alt="Nada mas que soy un ejemplo de una barra de desplazamiento. ¡No me pulses!" align="right"/>';
+document.write(thecode);
+-->
+</script>
+          <br /><br /><p>Algunas veces un documento no cabe en la pantalla de la computadora.  Una barra de desplazamiento está a la derecha de la pantalla (donde la mano está moviéndose),<br /> le deja mover el documento para que vea las partes que no se puede ver al momento.</p><br /><br />
+          <div align="center">
+            <a href="scroll2.htm"><img src="images/forward2.gif"
+            border="0" width="85" height="108"
+            alt="Púlseme para seguir a la próxima página." /></a><br />
+            <a href="scroll2.htm"><br /><br /><span class="next">Pulse aquí</span></a> <span
+            class="next">para seguir a la próxima página.</span>
+          </div>
+        </td>
+        
+      </tr>
+    </table>
+    
+  <script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-4500748-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script></body>
+
+</html>

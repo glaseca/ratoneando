@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: ¡Ejercicios del Ratón!</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+var numChecked=0;
+var cont = new Image(132,24);
+cont.src="images/continue.gif";
+
+var but = new Array(10);
+but[0] = false;
+but[1] = false;
+but[2] = false;
+but[3] = false;
+but[4] = false;
+but[5] = false;
+but[6] = false;
+but[7] = false;
+but[8] = false;
+but[9] = false;
+
+
+
+
+function setCheck(theImage){
+if (but[theImage]==false){
+but[theImage] = true;
+numChecked++;
+if (numChecked==9) document.advance.src="images/continue.gif"
+}
+}
+
+function testChecks(){
+if (numChecked==9)
+window.location="m36.htm";
+}
+function changePic(whichpic,theSource){
+document[whichpic].src="images/"+theSource;
+}
+   //-->
+    //]]>
+        </script>
+
+  </head>
+  <body>
+  	<h1>Ratoneando</h1> 
+		<p>Botones tipo radio permiten escoger una opción nada mas de un grupo de opciones.  Pulse cada botón tipo radio abajo para continuar.  (Fíjense que nada más que va a estar una seleccionada al mismo tiempo.)</p>
+
+			<form>
+			<input type="radio" name="sample" id="one"  aria-label="Checkbox One" onClick="setCheck(1)" /><label for="one">Uno</label><br />
+			<input type="radio" name="sample" id="two"   aria-label="Checkbox Two" onClick="setCheck(2)" /><label for="two">Dos</label><br />
+			<input type="radio" name="sample" id="three" onClick="setCheck(3)" /><label for="three">Tres</label><br />
+			<input type="radio" name="sample" id="four" onClick="setCheck(4)" /><label for="four">Cuatro</label><br />
+			<input type="radio" name="sample" id="five" onClick="setCheck(5)" /><label for="five">Cinco</label><br />
+			<input type="radio" name="sample" id="six"   aria-label="Checkbox Six" onClick="setCheck(6)" /><label for="six">Seis</label><br />
+			<input type="radio" name="sample" id="seven" onClick="setCheck(7)" /><label for="seven">Siete</label><br />
+			<input type="radio" name="sample" id="eight" onClick="setCheck(8)" /><label for="eight">Ocho</label><br />
+			<input type="radio" name="sample" id="nine" onClick="setCheck(9)" /><label for="nine">Nueve</label><br />
+			</form>
+<p><a href="javascript:testChecks()"><img src="images/spacer.gif" width="132" height="24" name="advance" alt="Continua" border="0" /></a></p>
+  <script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-4500748-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script></body>
+
+</html>

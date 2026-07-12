@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: ¡Ejercicios del Ratón!</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+	<script language="JavaScript" type="text/javascript" src="sniffer.js">
+</script>
+<script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+var numChecked=0;
+var check = new Image(64,64);
+var cont = new Image(132,24);
+var button6 = new Image(128,25);
+var button7 = new Image(147,47);
+
+var but = new Array(8);
+but[1] = false;
+but[2] = false;
+but[3] = false;
+but[4] = false;
+but[5] = false;
+but[6] = false;
+but[7] = false;
+
+check.src="images/checkmark.gif";
+cont.src="images/continue.gif";
+button6.src="images/but6b.gif";
+button7.src="images/but7b.gif";
+
+function setCheck(theImage){
+if (but[theImage]==false){
+but[theImage] = true;
+var target = eval("document.but" + theImage);
+target.src="images/checkmark.gif";
+numChecked++;
+if (numChecked==7) document.advance.src="images/continue.gif"
+}
+}
+
+function testChecks(){
+if (numChecked==7)
+window.location="m24.htm";
+}
+function changePic(whichpic,theSource){
+document[whichpic].src="images/"+theSource;
+}
+   //-->
+    //]]>
+        </script>
+  </head>
+  <body>
+    <h1>Ratoneando</h1>
+		<div class="mborder" align="center">
+			<p>Pulse cada botón debajo para continuar a la próxima página.</p><br />
+			<div class="flex-container">
+				<div class="flex-child">
+					<form action="">
+					<input type="button" value="Púlseme" onClick="setCheck(1)" /> &emsp; &emsp; <img src="images/spacer.gif" width="64" height="64" alt="" name="but1" />
+					</form>
+				</div>
+				<div class="flex-child">
+					<form action="">
+					<input type="button" value="Próxima" onClick="setCheck(2)" /> &emsp; &emsp;	<img src="images/spacer.gif" width="64" height="64" alt="" name="but2" />
+					</form>
+				</div>
+			</div>
+			<div class="flex-container">
+				<div class="flex-child">
+					<form action="">
+					<input type="button" value="Yo también" onClick="setCheck(3)" /> &emsp; &emsp;	<img src="images/spacer.gif" width="64" height="64" alt="" name="but3" />
+					</form>
+				</div>
+				<div class="flex-child">
+					<br />
+					<script language="JavaScript" type="text/javascript">
+					<!--
+					if (ns4){document.write('<a href=\"javascript:void(0)\" onClick=\"setCheck(4)\"><img src=\"images/but4.gif\" width=\"60\" height=\"40\" alt=\"flecha\" border=\"0\" /></a>');}
+					else {document.write('<img src=\"images/but4.gif\" width=\"60\" height=\"40\" alt=\"flecha\" onClick=\"setCheck(4)\" />')}
+					-->
+					</script>
+					 &emsp; &emsp;	<img src="images/spacer.gif" width="64" height="64" alt="" name="but4" /></td>
+				</div>	
+			</div>
+			<br /><br />
+			<div class="flex-container">
+				<div class="flex-child">
+					<script language="JavaScript" type="text/javascript">
+					<!--
+					if (ns4){document.write('<a href=\"javascript:void(0)\" onClick=\"setCheck(5)\"\"><img src=\"images/but5.gif\" width=\"64\" height=\"64\" alt=\"boton de inicio\" border=\"0\" /></a>');}
+					else {document.write('<img src=\"images/but5.gif\" width=\"64\" height=\"64\" alt=\"boton de inicio\" onClick=\"setCheck(5)\" />')}
+					-->
+					</script>
+					&emsp; &emsp; <img src="images/spacer.gif" width="64" height="64" alt="" name="but5" />
+				</div>
+				<div class="flex-child">
+					<script language="JavaScript" type="text/javascript">
+					<!--
+					if (ns4){document.write('<a href=\"javascript:void(0)\" onClick=\"setCheck(6)\" onMouseOver=\"changePic(\'metal\',\'but6b.gif\')\" ' + 'onMouseOut=\"changePic(\'metal\',\'but6.gif\')\"><img src=\"images/but6.gif\" width=\"128\" height=\"25\" alt=\"casa botón\"  name=\"metal\" border=\"0\" /></a>');}
+					else {document.write('<img src=\"images/but6.gif\" width=\"128\" height=\"25\" alt=\"casa botón\" onClick=\"setCheck(6)\" onMouseOver=\"changePic(\'metal\',\'but6b.gif\')\" onMouseOut=\"changePic(\'metal\',\'but6.gif\')\" name=\"metal\" />')}
+					-->
+					</script>
+					&emsp; &emsp; <img src="images/spacer.gif" width="64" height="64" alt="" name="but6" /> 
+				</div>	
+			</div>
+			<br />
+			<div class="flex-container">
+				<div class="flex-child">					
+					<script language="JavaScript" type="text/javascript">
+					<!--
+					if (ns4){document.write('<a href=\"javascript:void(0);\" onClick=\"setCheck(7)\" onMouseDown=\"changePic(\'alien\',\'but7b.gif\')\" onMouseUp=\"changePic(\'alien\',\'but7.gif\')\" ' + 'onMouseOut=\"changePic(\'alien\',\'but7.gif\')\" ><img src=\"images/but7.gif\" width=\"147\" height=\"47\" alt=\"abrir\" name=\"alien\" border=\"0\" /></a> ');}
+					else {document.write('<img src=\"images/but7.gif\" width=\"147\" height=\"47\" alt=\"abrir\" name=\"alien\" onClick=\"setCheck(7)\" onMouseDown=\"changePic(\'alien\',\'but7b.gif\')\" ' + 'onMouseUp=\"changePic(\'alien\',\'but7.gif\')\" onMouseOut=\"changePic(\'alien\',\'but7.gif\')\" /> ')}
+					-->
+					</script>
+					&emsp; &emsp; <img src="images/spacer.gif" width="64" height="64" alt="" name="but7" />
+				</div>
+				<div class="flex-child">
+					<br /><br /><br />
+					<a href="javascript:testChecks()"><img src="images/spacer.gif" width="132" height="24" name="advance" alt="Continue" border="0" /></a></td>
+				</div>
+			</div>
+		</div>
+					<script type="text/javascript">
+					var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+					document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+					</script>
+					<script type="text/javascript">
+					var pageTracker = _gat._getTracker("UA-4500748-1");
+					pageTracker._initData();
+					pageTracker._trackPageview();
+					</script></body>
+
+</html>

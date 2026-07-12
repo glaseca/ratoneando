@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: ¡Ejercicios del Ratón!</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+
+<script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+var numChecked=0;
+var cont = new Image(132,24);
+cont.src="images/continue.gif";
+
+var but = new Array(10);
+but[0] = false;
+but[1] = false;
+but[2] = false;
+but[3] = false;
+but[4] = false;
+but[5] = false;
+but[6] = false;
+but[7] = false;
+but[8] = false;
+but[9] = false;
+
+
+
+
+function setCheck(theImage){
+if (but[theImage]==false){
+but[theImage] = true;
+numChecked++;
+if (numChecked==9) document.advance.src="images/continue.gif"
+}
+}
+
+function testChecks(){
+if (numChecked==9)
+window.location="m34.htm";
+}
+function changePic(whichpic,theSource){
+document[whichpic].src="images/"+theSource;
+}
+   //-->
+    //]]>
+        </script>
+
+  </head>
+  <body>
+  	<h1>Ratoneando</h1> 
+Las casillas dejan que escojas una o más opciones de un grupo de opciones.  Pulsa dentro de cada casilla que está al lado de los números para continuar.
+<br />
+<br />
+	<form> 
+		<fieldset>
+		<Legend>Checkboxes</legend>
+		<input type="checkbox" name="sample" id="One"  aria-label="Checkbox One" onClick="setCheck(1)" /><label for="One">Uno</label><br />
+		<input type="checkbox" name="sample" id="Two"  aria-label="Checkbox Two" onClick="setCheck(2)" /><label for="Two">Dos</label><br />
+		<input type="checkbox" name="sample" id="Three" onClick="setCheck(3)" /><label for="Three">Tres</label><br />
+		<input type="checkbox" name="sample" id="Four" onClick="setCheck(4)" /><label for="Four">Cuatro</label><br />
+		<input type="checkbox" name="sample" id="Five" onClick="setCheck(5)" /><label for="Five">Cinco</label><br />
+		<input type="checkbox" name="sample" id="Six"  aria-label="Checkbox Six" onClick="setCheck(6)" /><label for="Six">Seis</label><br />
+		<input type="checkbox" name="sample" id="Seven" onClick="setCheck(7)" /><label for="Seven">Siete</label><br />
+		<input type="checkbox" name="sample" id="Eight" onClick="setCheck(8)" /><label for="Eight">Ocho</label><br />
+		<input type="checkbox" name="sample" id="Nine" onClick="setCheck(9)" /><label for="Nine">Nueve</label><br />
+		</fieldset>
+	</form>
+<p><a href="javascript:testChecks()"><img src="images/spacer.gif" width="132" height="24" name="advance" alt="Continua" border="0" /></a></p>
+  <script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-4500748-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script></body>
+
+</html>

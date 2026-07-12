@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: Iconos</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+	<script language="JavaScript" type="text/javascript" src="sniffer.js"></script>
+    <script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+var icon1b = new Image(40,40);
+var icon2b = new Image(40,40);
+var icon3b = new Image(40,40);
+var mess1 = new Image(120,40);
+var mess2 = new Image(120,40);
+var mess3 = new Image(120,40);
+icon1b.src="images/icon1b.gif"
+icon2b.src="images/icon2b.gif"
+icon3b.src="images/icon3b.gif"
+mess1.src="images/mess1.gif"
+mess2.src="images/mess2.gif"
+mess3.src="images/mess3.gif"
+var click1="false";
+var click2="false";
+var click3="false";
+
+
+function checkIcons(e){
+if (!mac){
+  if (document.all){
+  if (event.keyCode==13 || event.keyCode==14){
+  if (click1=="true") openWindow(1)
+  else if (click2=="true") openWindow(2)
+  else if (click3=="true") openWindow(3)
+  }
+  }
+  else if (document.layers || window.Event){
+  if (e.which==13 || e.which==14){
+  if (click1=="true") openWindow(1)
+  else if (click2=="true") openWindow(2)
+  else if (click3=="true") openWindow(3)
+  }
+  }
+  else if (event.keyCode==13 || event.keyCode==14){
+  if (click1=="true") openWindow(1)
+  else if (click2=="true") openWindow(2)
+  else if (click3=="true") openWindow(3)
+  }
+}
+else {
+  if (document.layers || window.Event){
+  if (e.which==13 || e.which==14){
+  if (click1=="true") flashMessage(1)
+  else if (click2=="true") flashMessage(2)
+  else if (click3=="true") flashMessage(3)
+  }
+  }
+  else if (document.all){
+  if (event.keyCode==13 || event.keyCode==14){
+  if (click1=="true") flashMessage(1)
+  else if (click2=="true") flashMessage(2)
+  else if (click3=="true") flashMessage(3)
+  }
+  }
+  else if (event.keyCode==13 || event.keyCode==14){
+  if (click1=="true") flashMessage(1)
+  else if (click2=="true") flashMessage(2)
+  else if (click3=="true") flashMessage(3)
+  }
+}
+
+}
+
+if (document.addEventListener){
+  document.addEventListener('keyup', checkIcons, true); 
+} else if (document.attachEvent){
+  document.attachEvent('onkeyup', checkIcons);
+} else if (document.layers || window.Event || window.captureEvents){
+document.captureEvents(Event.KEYUP);
+document.onkeyup=checkIcons;
+}
+
+function handleClick(icon){
+if (icon==1) {
+if (click2=="true") {changePic("icon2","icon2.gif");
+  click2="false"}
+else if (click3=="true") {changePic("icon3","icon3.gif");
+  click3="false"};
+changePic("icon1","icon1b.gif");
+click1="true"
+}
+else if (icon==2) {
+if (click1=="true") {changePic("icon1","icon1.gif");
+click1="false"}
+else if (click3=="true") {changePic("icon3","icon3.gif");
+click3="false"}
+changePic("icon2","icon2b.gif");
+click2="true"
+}
+else if (icon==3) {
+if (click1=="true") {changePic("icon1","icon1.gif");
+click1="false"}
+else if (click2=="true") {changePic("icon2","icon2.gif");
+click2="false"}
+changePic("icon3","icon3b.gif");
+click3="true"
+}
+}
+
+function changePic(whichpic,theSource){
+document[whichpic].src="images/"+theSource;
+}
+
+function flashMessage(theMessage){
+if (theMessage==1){
+changePic("mess1","mess1.gif");
+setTimeout("changePic('mess1','blank.gif')", 2000);
+}
+else if (theMessage==2){
+changePic("mess2","mess2.gif");
+setTimeout("changePic('mess2','blank.gif')", 2000);
+}
+else if (theMessage==3){
+changePic("mess3","mess3.gif");
+setTimeout("changePic('mess3','blank.gif')", 2000);
+}
+}
+
+// -->
+    //]]>
+    </script>
+ <script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+function openWindow(theOne) {
+var w = screen.width;
+var h = screen.height;
+var leftside = (screen.width/2) - 250;
+var topside=(screen.height/2) - 100;
+if (theOne==3) popup="popup1.htm"
+else if (theOne==2) popup="popup2.htm"
+else if (theOne==1) popup="popup3.htm"
+var nw=window.open(popup,'','toolbar=no,location=no,directories=no,menubar=no,scrollbars=no,status=no,resizable=1,width=500,height=200,left='+leftside+',top='+topside+',screenX='+leftside+',screenY='+topside);
+}
+// -->
+    //]]>
+    </script>
+  </head>
+  <body>
+	<h1 class="title">Pulsando sobre los Iconos</h1>
+        <div align="right">
+			<img src="images/words.gif" width="130" height="33" alt="Ratoneando" />
+			<img src="images/mouse-sm.gif" align="middle" width="60" height="55" alt="Ratón" />
+		</div>
+			<script language="JavaScript" type="text/javascript">
+			<!--
+			var thetext;
+			thetext = '<p>Usando las fotos de iconos en su pantalla es una forma de empezar los programas en su computadora.</p>';
+
+			if (!mac){thetext = thetext + '<p>La primera forma de empezar un programa es pulsando el icono una vez (esto va a resaltar el icono). ' + 'Entonces pulse la tecla &quot;Enter&quot; en su teclado para empezar el programa. </p>' + '<p>Practique con los iconos hacia la derecha.  Para el propósito de este cursillo, una ventana pequeña va a abrirse sobre la pantalla existente.  Lea y siga las indicaciones en la nueva ventanilla para cerrarla.';}
+
+			if (mac){thetext = thetext + '<p>Al pulsar una vez sobre el icono lo selecciona.  El icono se va a poner más oscuro lo que indica que ha sido seleccionado.  ' +  'Entonces un mando del menú o del teclado pueden ser usados para decirle a la computadora que haga cierta función en el programa o documento.</p>' + '<p>Practique seleccionando los iconos pulsando cada uno de ellos  hacia la derecha.</p>';}
+
+			document.write(thetext);
+			-->
+			</script>
+		<div align="center">
+			<p class="emph1"><br /><script language="JavaScript" type="text/javascript">
+			<!--
+			if (mac){document.write("Pulse un icono debajo");}
+			else {document.write("Pulse un icono debajo y entonces pulse la tecla &quot;Enter&quot;");}
+			-->
+			</script></p>
+			<p ><script language="JavaScript" type="text/javascript">
+			<!--
+			if (ns4){document.write('<a href="#" onclick="handleClick(3)"><img src="images/icon3.gif" width="40" height="40" alt="" name="icon3" border="0" /></a>');}
+			else {document.write('<img src="images/icon3.gif" width="40" height="40" alt="" name="icon3" onclick="handleClick(3)" />');}
+			-->
+			</script></p>
+			 <!-- <img src="images/blank.gif" width="120" height="40" alt="" name="mess3" /> -->
+			<p><script language="JavaScript" type="text/javascript">
+			<!--
+			if (ns4){document.write('<a href="#" onclick="handleClick(2)"><img src="images/icon2.gif" width="40" height="40" alt="" name="icon2" border="0" /></a>');}
+			else {document.write('<img src="images/icon2.gif" width="40" height="40" alt="" name="icon2" onclick="handleClick(2)" />');}
+			-->
+			</script></p>
+				<p align="center"><img src="images/blank.gif" width="120" height="40" alt="" name="mess2" />
+				<script language="JavaScript" type="text/javascript">
+			<!--
+			if (ns4){document.write('<a href="#" onclick="handleClick(1)"><img src="images/icon1.gif" width="40" height="40" alt="" name="icon1" border="0" /></a>');}
+			else {document.write('<img src="images/icon1.gif" width="40" height="40" alt="" name="icon1" onclick="handleClick(1)" />');}
+			-->
+			</script>
+				<img src="images/blank.gif" width="120" height="40" alt="" name="mess1" />
+            
+    <br />
+	<br /><p align="center"><a href="opening2.htm"><img
+    src="images/forward2.gif" border="0" width="85" height="108"
+    alt="Púlseme para seguir a la próxima página." /></a><br />
+    <a href="opening2.htm"><span class="next">Pulse aquí</span></a> <span
+    class="next">para seguir a la próxima página.</span></p>
+  <script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-4500748-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script></body>
+
+</html>

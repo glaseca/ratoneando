@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: Pulsando en la Forma</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+	<script language="JavaScript" type="text/javascript" src="sniffer.js">
+</script>
+	
+    <script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+var d1 = new Image(130,99)
+var d2 = new Image(130,99)
+var d3 = new Image(130,99)
+var d4 = new Image(130,99)
+var d5 = new Image(130,99)
+var d6 = new Image(130,99)
+var d7 = new Image(130,99)
+var d8 = new Image(130,99)
+var d9 = new Image(130,99)
+var d10 = new Image(130,99)
+var d11 = new Image(130,99)
+var d12 = new Image(130,99)
+var d13 = new Image(130,99)
+var d14 = new Image(130,99)
+var d15 = new Image(130,99)
+d1.src="images/d1.jpg"
+d2.src="images/d2.jpg"
+d3.src="images/d3.jpg"
+d4.src="images/d4.jpg"
+d5.src="images/d5.jpg"
+d6.src="images/d6.jpg"
+d7.src="images/d7.jpg"
+d8.src="images/d8.jpg"
+d9.src="images/d9.jpg"
+d10.src="images/d10.jpg"
+d11.src="images/d11.jpg"
+d12.src="images/d12.jpg"
+d13.src="images/d13.jpg"
+d14.src="images/d14.jpg"
+d15.src="images/d15.jpg"
+
+function getDessert(){
+var eatTotal = 0;
+
+if (document.eatChoice.cake.checked) eatTotal= eatTotal + 1;
+if (document.eatChoice.pie.checked) eatTotal= eatTotal + 10;
+if (document.eatChoice.cookies.checked) eatTotal= eatTotal + 100;
+if (document.eatChoice.icecream.checked) eatTotal= eatTotal + 1000;
+
+if (eatTotal==0) {document.food.src="images/blank.gif"}
+else if (eatTotal==1) {document.food.src="images/d1.jpg"}
+else if (eatTotal==10) {document.food.src="images/d2.jpg"}
+else if (eatTotal==100) {document.food.src="images/d3.jpg"}
+else if (eatTotal==1000) {document.food.src="images/d4.jpg"}
+else if (eatTotal==11) {document.food.src="images/d5.jpg"}
+else if (eatTotal==101) {document.food.src="images/d6.jpg"}
+else if (eatTotal==1001) {document.food.src="images/d7.jpg"}
+else if (eatTotal==110) {document.food.src="images/d8.jpg"}
+else if (eatTotal==1010) {document.food.src="images/d9.jpg"}
+else if (eatTotal==1100) {document.food.src="images/d10.jpg"}
+else if (eatTotal==111) {document.food.src="images/d11.jpg"}
+else if (eatTotal==1011) {document.food.src="images/d12.jpg"}
+else if (eatTotal==1110) {document.food.src="images/d13.jpg"}
+else if (eatTotal==1101) {document.food.src="images/d14.jpg"}
+else if (eatTotal==1111) {document.food.src="images/d15.jpg"}
+}
+    //-->
+    //]]>
+    </script>
+		<script language="JavaScript" type="text/javascript">
+<!--
+function linkFork2(){
+//sends users to different pages depending on the browser being used
+if (mac)
+window.location="mac-opening2.htm"
+
+else if (ns4)
+window.location="opening-ns.htm"
+else
+window.location="opening.htm"
+}
+//-->
+</script>
+
+  </head>
+  <body>
+	<h1 class="title">Pulsando en la Forma</h1>
+        <div align="right">
+			<img src="images/words.gif" width="130" height="33" alt="Ratoneando" />
+			<img src="images/mouse-sm.gif" align="middle" width="60" height="55" alt="Ratón" />
+		</div>
+		<div>
+          <form aria-label="Seleccione un postre" name="eatChoice" action="">
+            <p>&emsp; &emsp; Seleccione un postre:<br />
+			&emsp; &emsp; <input type="checkbox" id="cake" name="cake" onClick="getDessert();"/><label for="cake" >bizcocho</label><br />
+			&emsp; &emsp; <input type="checkbox" id="pie" name="pie" onClick="getDessert();"/><label for="pie" >pastel</label><br />
+			&emsp; &emsp; <input type="checkbox" id="cookies" name="cookies" onClick="getDessert();"/><label for="cookies" >galletas</label><br />
+			&emsp; &emsp; <input type="checkbox" id="icecream" name="icecream" onClick="getDessert();"/><label for="icecream" >helado</label><br />
+			</p>
+			</form>
+			<!--<img src="images/blank.gif" width="130" height="99" name="food" alt="" /> -->
+					</td>
+					<td  valign="top">
+					  <ul>
+						<li>Los pequeños recuadros a la izquierda son <span
+						class="emph1">casillas de cotejo.</span>.<br />
+						<br />
+						</li>
+						<li>Permiten seleccionar <span class="emph3">una o más</span> opciones de una lista.<br />
+						<br />
+						</li>
+						<li>"Seleccione una o más opciones pulsando en las casillas.<br />
+						<br />
+						</li>
+			<li>Fíjese que una marca de cotejo aparecerá en la casilla para cada selección.<br />
+						<br />
+						</li>
+			<li>Pulse la misma casilla por segunda vez para eliminar su selección.<br />
+						<br />
+						</li>
+					  </ul>
+					</td>
+				  </tr>
+				</table>
+				<p align="center"><a href="forms5.htm"><img
+				src="images/forward2.gif" border="0" width="85" height="108"
+				alt="Púlseme para seguir a la próxima página." /></a><br />
+				 <br /><a href="forms5.htm"><span class="next">Pulse aquí</span></a> <span
+				class="next">para continuar a la próxima página.</span></p>
+			  <script type="text/javascript">
+			var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+			document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+			</script>
+			<script type="text/javascript">
+			var pageTracker = _gat._getTracker("UA-4500748-1");
+			pageTracker._initData();
+			pageTracker._trackPageview();
+			</script></body>
+
+</html>

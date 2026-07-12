@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: ¡Ejercicios del Ratón!</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+	<script language="JavaScript" type="text/javascript" src="sniffer.js"></script>
+<script language="JavaScript" type="text/javascript">
+<!--
+function doAlert(){
+if (confirm('¿Quieres continuar a la próxima página?'))
+{
+if (ns4)window.location="m33.htm";
+else window.location="m32.htm"
+}
+}
+//-->
+</script>
+<script type="text/javascript" language="JavaScript">
+<!--
+
+var mess2 = new Image(425,160);
+mess2.src="images/alertmessage.gif"
+
+function changePic(whichpic,theSource){
+document[whichpic].src="images/"+theSource;
+}
+
+function flashMessage(theimage){
+changePic("mess1","alertmessage.gif");
+setTimeout("changePic('mess1',theimage)", 15000);
+}
+
+// --> 
+</script>
+  </head>
+  <body>
+	<h1>Ratoneando</h1>  
+	<div class="flex-container">
+		<div class="flex-child">
+			<script language="JavaScript" type="text/javascript">
+			<!--
+			var theimage="";
+			if (winvista){ theimage="alertvista.gif"}
+			else if (winxp) {theimage="alertxp.gif"}
+			else if (lin){theimage="alertlinux.gif"}
+			else if (mac){theimage="alertosx.gif"}
+			else {theimage="alert.gif"}
+
+	<!--		var thecode='<img src="images/' + theimage + '" width="425" height="160" align="right" alt="ejemplo de una caja de aviso" name="mess1" onClick="flashMessage(theimage)" />';
+			document.write(thecode);
+			-->
+			</script>
+			Las cajas de aviso son mensajes pequeños que la computadora pone en la pantalla para alertarnos de alguna información importante o para preguntarnos algo antes de ejecutar el comando.  A la derecha mostramos un ejemplo de una caja de aviso.
+
+			<p>Cuando la caja aparece, tienes que leer el mensaje o la pregunta y pulsar el botón apropiado para responder.</p>  
+
+			<p>Pulse el enlace debajo para que salga la caja de aviso, entonces lea el mensaje y pulse el botón apropiado.</p>
+			<a href="javascript:doAlert()">Pulse para mostrar la caja de aviso</a>
+		</div>
+		<div class="flex-child">
+		</div>
+	</div>
+		  <script type="text/javascript">
+		var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+		document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+		</script>
+		<script type="text/javascript">
+		var pageTracker = _gat._getTracker("UA-4500748-1");
+		pageTracker._initData();
+		pageTracker._trackPageview();
+		</script></body>
+
+</html>

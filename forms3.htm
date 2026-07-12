@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+  <head>
+    <meta http-equiv="content-type"
+    content="text/html; charset=ISO-8859-1" />
+    <meta http-equiv="content-language" content="es" />
+    <meta name="Author"
+    content="Palm Beach County Library System" />
+    <title>Ratoneando: Formas</title>
+    <link rel="StyleSheet" href="mousing.css" type="text/css" />
+	<script language="JavaScript" type="text/javascript" src="sniffer.js">
+</script>
+	
+    <script type="text/javascript" language="JavaScript">
+    //<![CDATA[
+<!--
+var dog = new Image(125,125)
+var cat = new Image(125,125)
+var bird = new Image(125,125)
+var fish = new Image(125,125)
+var turtle = new Image(125,125)
+var rabbit = new Image(125,125)
+var hamster = new Image(125,125)
+
+dog.src="images/dog.jpg"
+cat.src="images/cat.jpg"
+bird.src="images/bird.jpg"
+fish.src="images/fish.jpg"
+turtle.src="images/turtle.jpg"
+rabbit.src="images/rabbit.jpg"
+hamster.src="images/hamster.jpg"
+
+function getPie(choice){
+if (choice==0) {document.pet.src="images/dog.jpg"}
+else if (choice==1) {document.pet.src="images/cat.jpg"}
+else if (choice==2) {document.pet.src="images/bird.jpg"}
+else if (choice==3) {document.pet.src="images/fish.jpg"}
+else if (choice==4) {document.pet.src="images/turtle.jpg"}
+else if (choice==5) {document.pet.src="images/rabbit.jpg"}
+else if (choice==6) {document.pet.src="images/hamster.jpg"}
+
+}
+    //-->
+    //]]>
+    </script>
+	
+  </head>
+  <body>
+	<h1 class="title">Pulsando en la Forma</h1>
+        <div align="right">
+			<img src="images/words.gif" width="130" height="33" alt="Ratoneando" />
+			<img src="images/mouse-sm.gif" align="middle" width="60" height="55" alt="Ratón" />
+		</div>
+		<div>
+          <form name="pieChoice" action="">
+            <p>&emsp; &emsp; <label for="example">Seleccionar su mascota ideal...<br /></label>
+             &emsp; &emsp; 
+			 <select aria-label="Seleccionar su mascota ideal" id="example" name="example" size="3" onchange="getPie(document.pieChoice.example.selectedIndex)">
+              <option value="0">
+                perro
+              </option>
+              <option value="1">
+                gato
+              </option>
+              <option value="2">
+                aves
+              </option>
+              <option value="3">
+                pescado
+              </option>
+              <option value="4">
+                tortuga
+              </option>
+              <option value="5">
+                conejo
+              </option>
+              <option value="6">
+                hámster
+              </option>      
+            </select> </p>
+
+          </form>
+			 <!--<<p>
+			<img src="images/blank.gif" width="125" height="125"name="pet" alt="" /></p> -->
+        </td>
+        <td  valign="top">
+          <ul>
+            <li>La caja hacia la izquierda es un <span
+            class="emph1">menú de desplazamiento</span>.<br />
+            <br />
+            </li>
+            <li>El lado derecho del menú tiene una barra de desplazamiento para acceder todas las opciones.<br />
+            <br />
+            </li>
+            <li>Use la barra de desplazamiento en el menú para ver todas las opciones.<br />
+            <br />
+            </li>
+            <li>Pulse una de las opciones para seleccionarla.<br />
+            <br />
+            </li>
+			<li>Fíjese que la opción que selecciono esta resaltada ahora.<br /></li>
+           
+          </ul>
+
+    <p align="center"><a href="forms4.htm"><img
+    src="images/forward2.gif" border="0" width="85" height="108"
+    alt="Púlseme para seguir a la próxima página." /></a><br /><br />
+     <a href="forms4.htm"><span class="next">Pulse aquí</span></a> <span
+    class="next">para seguir a la próxima página.</span></p>
+  <script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-4500748-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script></body>
+
+</html>
